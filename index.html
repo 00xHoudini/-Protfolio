@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Penetration Tester & Security Researcher portfolio. Specializing in web application security, network penetration testing, and red team operations.">
+    <meta name="keywords" content="penetration tester, cybersecurity, ethical hacker, security researcher, red team">
+    <meta name="author" content="Youssef Alaraky">
+    <title>Youssef Alaraky</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web@2.0.3"></script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  SCAN-LINE OVERLAY (aesthetic effect)      -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div class="scanline-overlay" aria-hidden="true"></div>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  CUSTOM CURSOR GLOW                        -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  NAVIGATION BAR                            -->
+    <!-- ═══════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-prefix">~/</span>portfolio<span class="logo-cursor">_</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Writeups</a></li>
+                <li><a href="#certifications" class="nav-link">Training</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Get In Touch</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  HERO SECTION                              -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <canvas class="matrix-rain" id="matrixCanvas" aria-hidden="true"></canvas>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">
+                    <span class="terminal-prompt">&gt;</span> Hello, I'm
+                </p>
+                <h1 class="hero-name glitch" data-text="Youssef Alaraky">Youssef Alaraky</h1>
+                <h2 class="hero-title">
+                    <span class="typing-wrapper">
+                    <span class="typing-text" id="typingText"></span><span class="type-caret" aria-hidden="true"></span>
+                    </span>
+                </h2>
+                <p class="hero-description">
+                    I break systems to make them stronger. Specialized in uncovering vulnerabilities 
+                    before the bad guys do.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="ph ph-eye"></i> View My Work
+                    </a>
+                    <a href="assets/docs/Youssef_Alaraky_CV.pdf" target="_blank" class="btn btn-secondary">
+                        <i class="ph ph-download-simple"></i> Download CV
+                    </a>
+                </div>
+            </div>
+            <div class="hero-terminal">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="terminal-title">root@kali:~#</span>
+                    </div>
+                    <div class="terminal-body">
+                        <pre><code id="terminalCode"><span class="t-prompt">┌──(root㉿kali)-[~]</span>
+<span class="t-prompt">└─#</span> <span class="t-cmd">whoami --info</span>
+
+<span class="t-open">  .----.       USER     :</span> <span class="t-label">Youssef Alaraky</span>
+<span class="t-open"> /      \      ROLE     :</span> <span class="t-info">Junior Pentester & AppSec</span>
+<span class="t-open">|  () () |     EDU      :</span> <span class="t-info">B.Sc. Cybersecurity (Alex Univ)</span>
+<span class="t-open"> \  ==  /      TRAINING :</span> <span class="t-warn">eJPTv2 | CCNA | MCSA | PT&AppSec</span>
+<span class="t-open">  `----'</span>
+
+<span class="t-info">[+] Status   : </span><span class="t-success">🟢 Systems Audited & Hardened</span>
+<span class="t-info">[+] Mission  : </span><span class="t-danger">Break systems to make them stronger</span>
+<span class="t-prompt">└─#</span> <span class="t-cursor">█</span></code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Stats Strip -->
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-number-wrap">
+                    <span class="stat-number" data-target="90">0</span><span class="stat-plus">+</span>
+                </div>
+                <span class="stat-label">Lab Hours</span>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number-wrap">
+                    <span class="stat-number" data-target="13">0</span><span class="stat-plus">+</span>
+                </div>
+                <span class="stat-label">Vulns Reported</span>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number-wrap">
+                    <span class="stat-number" data-target="4">0</span><span class="stat-plus">+</span>
+                </div>
+                <span class="stat-label">Training Tracks</span>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number-wrap">
+                    <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+                </div>
+                <span class="stat-label">Pentest Reports</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  ABOUT SECTION                             -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-decorator">&lt;</span>
+                About Me
+                <span class="title-decorator">/&gt;</span>
+            </h2>
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                            <img src="assets/images/profile.jpg" alt="Youssef Alaraky" style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px;">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <h3 class="about-heading">Junior Pentester & Competitive Programmer</h3>
+                    <p class="about-text">
+                        B.Sc. student in Cybersecurity at Alexandria University (CGPA: 3.646).
+                    </p>
+                    <p class="about-text">
+                        <strong>Specialized in vulnerability assessment, web application security, system hardening, and cryptography.</strong>
+                    </p>
+                    <p class="about-text">
+                        My goal is to secure enterprise networks and uncover critical flaws before attackers do.
+                    </p>
+                    <p class="about-text">
+                        CyberSecurity Department Manager at BYS Volunteer Initiative and experienced in hands-on penetration 
+                        testing methodologies, network administration (CCNA/MCSA), and developing custom security tools.
+                    </p>
+                    <div class="about-facts">
+                        <div class="fact-card">
+                            <i class="ph ph-map-pin"></i>
+                            <div>
+                                <span class="fact-label">Location</span>
+                                <span class="fact-value">Alexandria, Egypt</span>
+                            </div>
+                        </div>
+                        <div class="fact-card">
+                            <i class="ph ph-graduation-cap"></i>
+                            <div>
+                                <span class="fact-label">Education</span>
+                                <span class="fact-value">B.Sc. Cybersecurity</span>
+                            </div>
+                        </div>
+                        <div class="fact-card">
+                            <i class="ph ph-circle-wavy-check"></i>
+                            <div>
+                                <span class="fact-label">Availability</span>
+                                <span class="fact-value available">Available for projects</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  SKILLS SECTION                            -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-decorator">&lt;</span>
+                Skills & Tools
+                <span class="title-decorator">/&gt;</span>
+            </h2>
+            <div class="skills-grid">
+                <!-- Recon & Vulnerability Assessment -->
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="ph ph-magnifying-glass"></i></div>
+                    <h3 class="skill-name">Pentesting & Vulnerability Assessment</h3>
+                    <div class="skill-tools">
+                        <span class="tool-tag">Nmap</span>
+                        <span class="tool-tag">Metasploit</span>
+                        <span class="tool-tag">Burp Suite</span>
+                        <span class="tool-tag">Vuln Scanners</span>
+                    </div>
+                </div>
+                <!-- Web & Application Security -->
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="ph ph-globe"></i></div>
+                    <h3 class="skill-name">Web & App Security</h3>
+                    <div class="skill-tools">
+                        <span class="tool-tag">OWASP Top 10</span>
+                        <span class="tool-tag">AppSec</span>
+                        <span class="tool-tag">WordPress Hardening</span>
+                        <span class="tool-tag">Threat Hunting</span>
+                    </div>
+                </div>
+                <!-- Cryptography & Security Engineering -->
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="ph ph-key"></i></div>
+                    <h3 class="skill-name">Cryptography & Security Labs</h3>
+                    <div class="skill-tools">
+                        <span class="tool-tag">AES / DES / 3DES</span>
+                        <span class="tool-tag">RSA</span>
+                        <span class="tool-tag">SHA-256/512</span>
+                        <span class="tool-tag">PyCryptodome</span>
+                    </div>
+                </div>
+                <!-- Networking & Server Admin -->
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="ph ph-wifi-high"></i></div>
+                    <h3 class="skill-name">Networking & Server Admin</h3>
+                    <div class="skill-tools">
+                        <span class="tool-tag">CCNA</span>
+                        <span class="tool-tag">Windows Server (MCSA)</span>
+                        <span class="tool-tag">Troubleshooting</span>
+                        <span class="tool-tag">Cabling</span>
+                    </div>
+                </div>
+                <!-- Software Development -->
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="ph ph-code"></i></div>
+                    <h3 class="skill-name">Software Development</h3>
+                    <div class="skill-tools">
+                        <span class="tool-tag">Problem Solving</span>
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">Java</span>
+                        <span class="tool-tag">C++</span>
+                        <span class="tool-tag">Go</span>
+                        <span class="tool-tag">JavaScript</span>
+                        <span class="tool-tag">HTML</span>
+                        <span class="tool-tag">CSS</span>
+                    </div>
+                </div>
+                <!-- Soft Skills -->
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="ph ph-users-three"></i></div>
+                    <h3 class="skill-name">Soft Skills</h3>
+                    <div class="skill-tools">
+                        <span class="tool-tag">Leadership</span>
+                        <span class="tool-tag">Communication</span>
+                        <span class="tool-tag">Teamwork</span>
+                        <span class="tool-tag">Creativity</span>
+                        <span class="tool-tag">Time Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  SERVICES SECTION                          -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section services" id="services">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-decorator">&lt;</span>
+                Services
+                <span class="title-decorator">/&gt;</span>
+            </h2>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="ph ph-shield-warning"></i></div>
+                    <h3>Vulnerability Assessment</h3>
+                    <p>Practical techniques for identifying, assessing, and mitigating cybersecurity risks across modern IT environments and web assets.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="ph ph-globe"></i></div>
+                    <h3>Web App Security</h3>
+                    <p>Hands-on application security testing to detect flaws, logic vulnerabilities, and enforce secure coding practices.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="ph ph-wrench"></i></div>
+                    <h3>WordPress Security Hardening</h3>
+                    <p>Hardening WordPress systems, securing plugins and configurations against common web attack vectors and exploits.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="ph ph-cloud"></i></div>
+                    <h3>Cloud Security & Auditing</h3>
+                    <p>Reviewing cloud security configurations, compliance guidelines, and infrastructure security fundamentals.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="ph ph-binoculars"></i></div>
+                    <h3>Log Analysis & Threat Hunting</h3>
+                    <p>Monitoring security logs, detecting suspicious activities, and identifying potential security incidents across networks.</p>
+                </div>
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="ph ph-megaphone-simple"></i></div>
+                    <h3>Security Awareness Planning</h3>
+                    <p>Developing actionable security awareness campaigns and strategies to promote a security-conscious culture within organizations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  PROJECTS SECTION                          -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-decorator">&lt;</span>
+                Security Writeups & Reports
+                <span class="title-decorator">/&gt;</span>
+            </h2>
+            <div class="projects-grid">
+                <article class="project-card reveal" style="cursor: pointer;" onclick="window.open('assets/docs/Secure_Code_Review_Report.pdf', '_blank')">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <i class="ph ph-code-block"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="assets/docs/Secure_Code_Review_Report.pdf" target="_blank" class="project-link" title="Open Report PDF" onclick="event.stopPropagation();"><i class="ph ph-file-pdf"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3><a href="assets/docs/Secure_Code_Review_Report.pdf" target="_blank" style="color:inherit;text-decoration:none;" onclick="event.stopPropagation();">Secure Code Review & Vulnerability Assessment</a></h3>
+                        <p>Manual PHP source code review identifying 7 critical and high vulnerabilities including OS Command Injection, SQL Injection, Local File Inclusion (LFI), and Insecure File Upload.</p>
+                        <div class="project-tags">
+                            <span class="tag">Code Review</span>
+                            <span class="tag">PHP Security</span>
+                            <span class="tag">Static Analysis</span>
+                            <span class="tag">Vulnerability Assessment</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card reveal" style="cursor: pointer;" onclick="window.open('assets/docs/EternalBlue_Writeup.pdf', '_blank')">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <i class="ph ph-terminal-window"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="assets/docs/EternalBlue_Writeup.pdf" target="_blank" class="project-link" title="Open Writeup PDF" onclick="event.stopPropagation();"><i class="ph ph-file-pdf"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3><a href="assets/docs/EternalBlue_Writeup.pdf" target="_blank" style="color:inherit;text-decoration:none;" onclick="event.stopPropagation();">EternalBlue (MS17-010) Lab Walkthrough</a></h3>
+                        <p>Complete TryHackMe lab writeup detailing SMB scanning, Metasploit MS17-010 exploitation, Meterpreter shell migration, hash dumping, and JTR password cracking.</p>
+                        <div class="project-tags">
+                            <span class="tag">TryHackMe</span>
+                            <span class="tag">MS17-010</span>
+                            <span class="tag">Metasploit</span>
+                            <span class="tag">John the Ripper</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card reveal" style="cursor: pointer;" onclick="window.open('assets/docs/OWASP_JuiceShop_Report.pdf', '_blank')">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <i class="ph ph-bug"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="assets/docs/OWASP_JuiceShop_Report.pdf" target="_blank" class="project-link" title="Open Pentest Report PDF" onclick="event.stopPropagation();"><i class="ph ph-file-pdf"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3><a href="assets/docs/OWASP_JuiceShop_Report.pdf" target="_blank" style="color:inherit;text-decoration:none;" onclick="event.stopPropagation();">OWASP Juice Shop — Web Security Audit Report</a></h3>
+                        <p>Full web application security assessment report identifying 12 vulnerabilities including DOM XSS, SQLi Auth Bypass, IDOR, Price Manipulation, and File Upload bypasses.</p>
+                        <div class="project-tags">
+                            <span class="tag">Web Pentest</span>
+                            <span class="tag">OWASP Top 10</span>
+                            <span class="tag">Burp Suite</span>
+                            <span class="tag">Pentest Audit</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  CERTIFICATIONS SECTION                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section certifications" id="certifications">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-decorator">&lt;</span>
+                Training & Courses
+                <span class="title-decorator">/&gt;</span>
+            </h2>
+            <div class="certs-grid">
+                <div class="cert-card reveal">
+                    <div class="cert-badge">
+                        <i class="ph ph-shield-check"></i>
+                    </div>
+                    <h3 class="cert-name">eJPTv2</h3>
+                    <p class="cert-full">Junior Penetration Tester (Hands-on Training - Completed)</p>
+                    <span class="cert-org">eLearnSecurity</span>
+                    <span class="cert-year">Jul 2026 – Aug 2026</span>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-badge">
+                        <i class="ph ph-tree-structure"></i>
+                    </div>
+                    <h3 class="cert-name">CCNA</h3>
+                    <p class="cert-full">Cisco Certified Network Associate (Training Completed)</p>
+                    <span class="cert-org">Cisco Networking Fundamentals</span>
+                    <span class="cert-year">Dec 2024 – Apr 2025</span>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-badge">
+                        <i class="ph ph-certificate"></i>
+                    </div>
+                    <h3 class="cert-name">PT & AppSec</h3>
+                    <p class="cert-full">Penetration Testing & Application Security Track</p>
+                    <span class="cert-org">National Telecommunication Institute (NTI)</span>
+                    <span class="cert-year">Jul 2026 – Aug 2026</span>
+                </div>
+                <div class="cert-card reveal">
+                    <div class="cert-badge">
+                        <i class="ph ph-desktop"></i>
+                    </div>
+                    <h3 class="cert-name">MCSA</h3>
+                    <p class="cert-full">Windows Server Administration (Training Completed)</p>
+                    <span class="cert-org">Microsoft Systems Administration</span>
+                    <span class="cert-year">Jul 2025 – Sept 2025</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  CONTACT SECTION                           -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-decorator">&lt;</span>
+                Get In Touch
+                <span class="title-decorator">/&gt;</span>
+            </h2>
+            <p class="contact-subtitle reveal">Ready to secure your systems? Let's talk.</p>
+            <div class="contact-grid">
+                <form class="contact-form reveal" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Inquiry">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">
+                        <i class="ph ph-paper-plane-tilt"></i> Send Message
+                    </button>
+                </form>
+                <div class="contact-info reveal">
+                    <div class="info-card">
+                        <i class="ph ph-phone"></i>
+                        <div>
+                            <span class="info-label">Phone / WhatsApp</span>
+                            <a href="https://wa.me/201226131165" target="_blank" class="info-value">+20 122 613 1165</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-envelope-simple"></i>
+                        <div>
+                            <span class="info-label">Email</span>
+                            <a href="mailto:youssefhamada16@gmail.com" class="info-value">youssefhamada16@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-map-pin"></i>
+                        <div>
+                            <span class="info-label">Location</span>
+                            <span class="info-value">Alexandria, Egypt</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-circle-wavy-check"></i>
+                        <div>
+                            <span class="info-label">Status</span>
+                            <span class="info-value available">🟢 Available for hire</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/00xHoudini" target="_blank" class="social-link" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+                        <a href="https://www.linkedin.com/in/youssef-7amada" target="_blank" class="social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                        <a href="https://www.facebook.com/youssef.hamada.55517" target="_blank" class="social-link" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                        <a href="https://wa.me/201226131165" target="_blank" id="whatsappSocialLink" class="social-link" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                        <a href="mailto:youssefhamada16@gmail.com" class="social-link" aria-label="Email"><i class="ph ph-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  FOOTER                                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-prefix">~/</span>portfolio<span class="logo-cursor">_</span>
+                </div>
+                <p class="footer-copy">&copy; 2026 Youssef Hamada Alaraky. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--  FLOATING BUTTONS                           -->
+    <!-- ═══════════════════════════════════════════ -->
+    <a href="https://wa.me/201226131165" target="_blank" id="whatsappFloatBtn" class="whatsapp-float" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+        <i class="ph ph-whatsapp-logo"></i>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="ph ph-caret-up"></i>
+    </button>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
